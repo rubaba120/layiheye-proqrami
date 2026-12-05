@@ -1,0 +1,2 @@
+# layiheye-proqrami
+sergiler haqqinda
